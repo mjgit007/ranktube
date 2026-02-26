@@ -1,0 +1,13 @@
+# Core — CLI only
+# pip install ranktube
+google-api-python-client>=2.0.0
+google-auth>=2.0.0
+python-dotenv>=1.0.0
+
+# UI extra — browser interface
+# pip install ranktube[ui]
+streamlit>=1.32.0
+
+# Dev extra — testing
+# pip install ranktube[dev]
+pytest>=7.0.0

@@ -1,0 +1,19 @@
+# Environment variables (never commit secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Editor
+.DS_Store
+.vscode/
+.idea/
