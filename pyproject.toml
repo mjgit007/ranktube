@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ranktube"
-version = "0.1.0"
-description = "YouTube search CLI and UI that ranks results by relevance using YouTube Data API v3"
+version = "0.2.0"
+description = "YouTube search CLI and browser UI that ranks results by relevance using YouTube Data API v3. Supports keyword scoring, channel filtering, multiple output modes, and a Streamlit UI with first-run setup."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
@@ -40,9 +40,9 @@ dev = ["pytest>=7.0.0"]
 all = ["ranktube[ui,dev]"]
 
 [project.urls]
-Homepage = "https://github.com/mjshetty/ranktube"
-Repository = "https://github.com/mjshetty/ranktube"
-"Bug Tracker" = "https://github.com/mjshetty/ranktube/issues"
+Homepage = "https://github.com/mjgit007/ranktube"
+Repository = "https://github.com/mjgit007/ranktube"
+"Bug Tracker" = "https://github.com/mjgit007/ranktube/issues"
 
 [project.scripts]
 ranktube = "ranktube.cli:main"
